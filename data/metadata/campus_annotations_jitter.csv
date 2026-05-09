@@ -1,0 +1,165 @@
+file,class,lat,lon,timestamp,notes,rms,dbfs,peak_db,duration_s,samplerate,too_quiet,matched_path
+ArtCircle_part1,street_music,18.654297454011882,73.762844028977,15:29:30,Singing + Music,0.009685,-40.28,-24.08,5.0,16000,True,audio_split/ArtCircle_part1.wav
+ArtCircle_part2,street_music,18.65435507143064,73.76291853024955,15:29:30,Singing + Music,0.01527,-36.32,-20.1,5.0,16000,False,audio_split/ArtCircle_part2.wav
+ArtCircle_part3,street_music,18.65433319939418,73.7628670780065,15:29:30,Singing + Music,0.018805,-34.51,-19.26,5.0,16000,False,audio_split/ArtCircle_part3.wav
+ArtCircle_part4,street_music,18.654319865848418,73.76285365185103,15:29:30,Singing + Music,0.014902,-36.54,-21.3,5.0,16000,False,audio_split/ArtCircle_part4.wav
+ArtCircle_part5,street_music,18.654275601864043,73.76283907751416,15:29:30,Singing + Music,0.016918,-35.43,-20.27,5.0,16000,False,audio_split/ArtCircle_part5.wav
+ArtCircle_part6,street_music,18.65427559945203,73.76289408929432,15:29:30,Singing + Music,0.01664,-35.58,-23.18,5.0,16000,False,audio_split/ArtCircle_part6.wav
+ArtCircle_part7,street_music,18.654265808361217,73.76290275643618,15:29:30,Singing + Music,0.014288,-36.9,-21.06,4.458,16000,False,audio_split/ArtCircle_part7.wav
+CafeteriaArch_part1,chatter,18.652580617614575,73.76231365878289,13:48:40,Multiple people talking in cafeteria with background noise,0.119025,-18.49,-5.55,5.0,16000,False,audio_split/CafeteriaArch_part1.wav
+CafeteriaArch_part2,chatter,18.652554111501175,73.76236320930583,13:48:40,Multiple people talking in cafeteria with background noise,0.093134,-20.62,-7.89,5.0,16000,False,audio_split/CafeteriaArch_part2.wav
+CafeteriaArch_part3,chatter,18.65256480725778,73.76233464957751,13:48:40,Crowd talking with heavy background noise (cafeteria ambience),0.119811,-18.43,-5.71,5.0,16000,False,audio_split/CafeteriaArch_part3.wav
+CafeteriaArch_part4,chatter,18.65249605844943,73.76237651727904,13:48:40,Multiple people talking in cafeteria with background noise,0.108501,-19.29,-5.36,5.0,16000,False,audio_split/CafeteriaArch_part4.wav
+CafeteriaArch_part5,chatter,18.652590990985214,73.7623294366429,13:48:40,Multiple people talking in cafeteria with background noise,0.097416,-20.23,-8.27,5.0,16000,False,audio_split/CafeteriaArch_part5.wav
+CafeteriaArch_part6,chatter,18.65257724426408,73.76238109377381,13:48:40,Multiple people talking in cafeteria with background noise,0.096229,-20.33,-7.78,5.0,16000,False,audio_split/CafeteriaArch_part6.wav
+CafeteriaArch_part7,background,18.652515233911068,73.76235067353463,13:48:40,"Low-volume ambient cafeteria noise, faint crowd hum, no clear speech",0.076002,-22.38,-8.78,1.626,16000,False,audio_split/CafeteriaArch_part7.wav
+Canteen_part1,background,18.65133418249672,73.76246267299886,15:18:19,"Distant chatter, faint crowd noise, low energy",0.004299,-47.33,-27.09,5.0,16000,True,audio_split/Canteen_part1.wav
+Canteen_part2,chatter,18.651334340450983,73.76238275209441,15:18:19,"Distant chatter, faint crowd noise, low energy, some clear speech",0.00405,-47.85,-25.07,5.0,16000,True,audio_split/Canteen_part2.wav
+Canteen_part3,chatter,18.651346424224297,73.7624031066351,15:18:19,Multiple people talking with background noise,0.003274,-49.7,-33.93,5.0,16000,True,audio_split/Canteen_part3.wav
+Canteen_part4,chatter,18.651368475643164,73.76238034735212,15:18:19,Multiple people talking with background noise,0.002835,-50.95,-37.48,5.0,16000,True,audio_split/Canteen_part4.wav
+Canteen_part5,chatter,18.651359194501865,73.76246146936182,15:18:19,Multiple people talking with background noise,0.004019,-47.92,-31.65,5.0,16000,True,audio_split/Canteen_part5.wav
+Canteen_part6,background,18.65134512291402,73.76245673393534,15:18:19,"Distant chatter, faint crowd noise, low energy",0.005313,-45.49,-24.28,5.0,16000,True,audio_split/Canteen_part6.wav
+Canteen_part7,chatter,18.651377185289473,73.76239479416276,15:18:19,Multiple people talking with background noise,0.003597,-48.88,-34.83,3.321,16000,True,audio_split/Canteen_part7.wav
+ClgChowk_part1,chatter,18.652210949386063,73.76248699840461,15:08:36,Multiple people talking,0.003503,-49.11,-26.28,5.0,16000,True,audio_split/ClgChowk_part1.wav
+ClgChowk_part2,chatter,18.652226214464854,73.76250272222002,15:08:36,People talking,0.00424,-47.45,-24.68,5.0,16000,True,audio_split/ClgChowk_part2.wav
+ClgChowk_part3,chatter,18.652233636184327,73.76247652008117,15:08:36,People talking,0.002891,-50.78,-34.85,5.0,16000,True,audio_split/ClgChowk_part3.wav
+ClgChowk_part4,chatter,18.65224260699842,73.76247396505784,15:08:36,People talking,0.002716,-51.32,-34.88,5.0,16000,True,audio_split/ClgChowk_part4.wav
+ClgChowk_part5,chatter,18.652275517596138,73.7624451852291,15:08:36,People talking,0.003368,-49.45,-33.54,5.0,16000,True,audio_split/ClgChowk_part5.wav
+ClgChowk_part6,chatter,18.652216967378216,73.76243031027678,15:08:36,People talking,0.003232,-49.81,-33.36,5.0,16000,True,audio_split/ClgChowk_part6.wav
+ClgChowk_part7,chatter,18.65224842344384,73.7625107215758,15:08:36,People talking,0.003502,-49.11,-22.0,3.832,16000,True,audio_split/ClgChowk_part7.wav
+Dharmaraj Chowk_part1,car_horn,18.650561241456888,73.76293204180571,13:21:20,Traffic in background with clear honking sounds.,0.095547,-20.4,-4.65,5.0,16000,False,audio_split/Dharmaraj Chowk_part1.wav
+Dharmaraj Chowk_part2,engine_idling,18.650506645041272,73.76290531014573,13:21:20,"Continuous vehicle traffic noise, no distinct honks",0.108762,-19.27,-6.64,5.0,16000,False,audio_split/Dharmaraj Chowk_part2.wav
+Dharmaraj Chowk_part3,engine_idling,18.65056275448519,73.7628759029791,13:21:20,"Continuous vehicle traffic noise, no distinct honks",0.116544,-18.67,-5.14,5.0,16000,False,audio_split/Dharmaraj Chowk_part3.wav
+Dharmaraj Chowk_part4,car_horn,18.65051905241237,73.76287692095745,13:21:20,Traffic in background with clear honking sounds.,0.12403,-18.13,-3.07,5.0,16000,False,audio_split/Dharmaraj Chowk_part4.wav
+Dharmaraj Chowk_part5,engine_idling,18.6505085051593,73.76291459556788,13:21:20,"Continuous vehicle traffic noise, no distinct honks",0.091871,-20.74,-7.78,5.0,16000,False,audio_split/Dharmaraj Chowk_part5.wav
+Dharmaraj Chowk_part6,car_horn,18.650596888553725,73.76293171102598,13:21:20,Traffic in background with clear honking sounds.,0.11068,-19.12,-5.13,5.0,16000,False,audio_split/Dharmaraj Chowk_part6.wav
+Entc building front seating area_part1,chatter,18.652738563203307,73.76267070864242,14:51:46,People talking,0.002139,-53.4,-37.8,5.0,16000,True,audio_split/Entc building front seating area_part1.wav
+Entc building front seating area_part2,chatter,18.65272283973481,73.76265998755458,14:51:46,People talking,0.002497,-52.05,-35.18,5.0,16000,True,audio_split/Entc building front seating area_part2.wav
+Entc building front seating area_part3,chatter,18.652672461376916,73.7626462031646,14:51:46,People talking,0.002257,-52.93,-35.09,5.0,16000,True,audio_split/Entc building front seating area_part3.wav
+Entc building front seating area_part4,chatter,18.6526517672114,73.76259041399649,14:51:46,People talking,0.002705,-51.36,-33.84,5.0,16000,True,audio_split/Entc building front seating area_part4.wav
+Entc building front seating area_part5,chatter,18.65271042330265,73.76259816287141,14:51:46,People talking,0.002402,-52.39,-36.4,5.0,16000,True,audio_split/Entc building front seating area_part5.wav
+Entc building front seating area_part6,chatter,18.652686015249373,73.76267185541884,14:51:46,People talking,0.002076,-53.65,-39.13,5.0,16000,True,audio_split/Entc building front seating area_part6.wav
+Gate1_part1,background,18.651625203823485,73.76125464290597,13:43:34,"Irregular static-like noise, no identifiable event — likely recording error or background interference",0.082189,-21.7,-8.13,5.0,16000,False,audio_split/Gate1_part1.wav
+Gate1_part2,car_horn,18.651662517691012,73.76119491970516,13:43:34,Mostly background noise with distinct horn sound at the end,0.053966,-25.36,-8.76,5.0,16000,False,audio_split/Gate1_part2.wav
+Gate1_part3,engine_idling,18.65161643885211,73.76120414715429,13:43:34,"Continuous traffic hum / vehicle engine sounds, no honks.",0.069741,-23.13,-8.91,5.0,16000,False,audio_split/Gate1_part3.wav
+Gate1_part4,engine_idling,18.651703932040206,73.76126035017691,13:43:34,"Continuous traffic hum / vehicle engine sounds, no honks.",0.097518,-20.22,-5.89,5.0,16000,False,audio_split/Gate1_part4.wav
+Gate1_part5,chatter,18.65163887799816,73.76119450615839,13:43:34,People talking with background traffic noise.,0.104208,-19.64,-6.41,5.0,16000,False,audio_split/Gate1_part5.wav
+Gate1_part6,car_horn,18.651679252228433,73.76121008080514,13:43:34,Traffic in background with clear honking sound,0.086497,-21.26,-4.81,5.0,16000,False,audio_split/Gate1_part6.wav
+Gate1_part7,car_horn,18.65164417110761,73.76124887337895,13:43:34,Clear honking sound,0.116785,-18.65,-4.07,1.208,16000,False,audio_split/Gate1_part7.wav
+Gate2_part1,car_horn,18.651387006802118,73.76169118951978,15:08:36,Clear honking sound at beginning followed by continuous engine noise,0.129843,-17.73,-3.9,5.0,16000,False,audio_split/Gate2_part1.wav
+Gate2_part2,engine_idling,18.651389671027935,73.76168719612595,15:08:36,"Continuous traffic hum / vehicle engine sounds, no honks.",0.116886,-18.64,-6.58,5.0,16000,False,audio_split/Gate2_part2.wav
+Gate2_part3,engine_idling,18.651353485445554,73.76164442693096,15:08:36,"Continuous traffic hum / vehicle engine sounds, no honks.",0.062386,-24.1,-8.61,5.0,16000,False,audio_split/Gate2_part3.wav
+Gate2_part4,background,18.651431958462776,73.76169321792214,15:08:36,"Distant honking, mild traffic hum, birds chirping at end",0.067843,-23.37,-8.35,5.0,16000,False,audio_split/Gate2_part4.wav
+Gate2_part5,car_horn,18.651412513282338,73.76164572490876,15:08:36,Continuous background traffic noise with a clear honk event,0.0519,-25.7,-10.1,5.0,16000,False,audio_split/Gate2_part5.wav
+Gate2_part6,engine_idling,18.651428949894157,73.76165453996983,15:08:36,"Continuous traffic hum, faint bird chirping at the end",0.051695,-25.73,-10.86,5.0,16000,False,audio_split/Gate2_part6.wav
+GATE3_part1,background,18.650998482735044,73.76236164914052,13:38:23,Distant horn and mild traffic noise. Possible faint screeching (not clear horn),0.006627,-43.57,-21.53,5.0,16000,True,audio_split/GATE3_part1.wav
+GATE3_part2,background,18.650968789997883,73.7623519632899,13:38:23,Distant traffic and faint people talking,0.00299,-50.49,-26.68,5.0,16000,True,audio_split/GATE3_part2.wav
+GATE3_part3,engine_idling,18.651001187423503,73.76237192234105,13:38:23,Distant traffic and faint people talking,0.003197,-49.91,-34.66,5.0,16000,True,audio_split/GATE3_part3.wav
+GATE3_part4,engine_idling,18.650917849250206,73.76235276128924,13:38:23,Continuous traffic hum,0.00744,-42.57,-15.49,5.0,16000,True,audio_split/GATE3_part4.wav
+GATE3_part5,engine_idling,18.650928598286242,73.76234383086033,13:38:23,Continuous traffic hum,0.005881,-44.61,-26.39,5.0,16000,True,audio_split/GATE3_part5.wav
+GATE3_part6,engine_idling,18.650913522728892,73.76229636747678,13:38:23,Distant traffic and horn with short engine sound at the end,0.005006,-46.01,-32.06,5.0,16000,True,audio_split/GATE3_part6.wav
+GATE3_part7,engine_idling,18.650941533033077,73.76232377158031,13:38:23,Continuous traffic hum,0.006763,-43.4,-24.06,4.876,16000,True,audio_split/GATE3_part7.wav
+Gate4_part1,engine_idling,18.654505867728968,73.76237552023677,14:56:41,Continuous traffic hum,0.07385,-22.63,-6.48,5.0,16000,False,audio_split/Gate4_part1.wav
+Gate4_part2,background,18.654494134903175,73.76237339896434,14:56:41,Distant traffic hum,0.031283,-30.09,-8.8,5.0,16000,False,audio_split/Gate4_part2.wav
+Gate4_part3,engine_idling,18.654549873750913,73.76244630105548,14:56:41,Continuous traffic hum,0.054795,-25.23,-8.63,5.0,16000,False,audio_split/Gate4_part3.wav
+Gate4_part4,background,18.65450267533267,73.76238830977248,14:56:41,Wind noise and mic distortion,0.15918,-15.96,0.0,5.0,16000,False,audio_split/Gate4_part4.wav
+Gate4_part5,background,18.65449509345097,73.76243820465552,14:56:41,Wind noise and mic distortion,0.13834,-17.18,-2.02,5.0,16000,False,audio_split/Gate4_part5.wav
+Gate4_part6,background,18.654521269608313,73.7624121138626,14:56:41,Wind noise and mic distortion,0.135239,-17.38,-3.25,5.0,16000,False,audio_split/Gate4_part6.wav
+Gate4_part7,background,18.654481092422497,73.76242848113036,14:56:41,Wind noise and mic distortion,0.133128,-17.51,-3.87,2.299,16000,False,audio_split/Gate4_part7.wav
+Ground_part1,background,18.652120219698077,73.76190526370931,15:39:57,Wind noise and mic distortion,0.042489,-27.43,-2.25,5.0,16000,False,audio_split/Ground_part1.wav
+Ground_part2,chatter,18.65204745506437,73.76191269038846,15:39:57,People talking,0.069122,-23.21,-6.87,5.0,16000,False,audio_split/Ground_part2.wav
+Ground_part3,background,18.65213868869366,73.76190425176938,15:39:57,Wind noise and mic distortion,0.076408,-22.34,-6.41,5.0,16000,False,audio_split/Ground_part3.wav
+Ground_part4,background,18.65211722447693,73.76187452429878,15:39:57,Very faint ambient sounds,0.021104,-33.51,-16.02,5.0,16000,False,audio_split/Ground_part4.wav
+Ground_part5,background,18.652059871568156,73.76192724521152,15:39:57,Wind noise and mic distortion,0.023431,-32.6,-14.46,5.0,16000,False,audio_split/Ground_part5.wav
+Ground_part6,background,18.652040552211712,73.76188307723625,15:39:57,Wind noise and mic distortion,0.037526,-28.51,-8.65,5.0,16000,False,audio_split/Ground_part6.wav
+OSM_part1,chatter,18.654239546142847,73.76060143159664,15:02:23,People talking,0.033001,-29.63,-12.18,5.0,16000,False,audio_split/OSM_part1.wav
+OSM_part2,chatter,18.654228685734385,73.7606635472296,15:02:23,People talking,0.04248,-27.44,-8.19,5.0,16000,False,audio_split/OSM_part2.wav
+OSM_part3,chatter,18.654230900716804,73.76061671106794,15:02:23,People talking,0.046597,-26.63,-8.83,5.0,16000,False,audio_split/OSM_part3.wav
+OSM_part4,engine_idling,18.65423512703467,73.76069304585843,15:02:23,Vehicle passing,0.075383,-22.45,-7.92,5.0,16000,False,audio_split/OSM_part4.wav
+OSM_part5,car_horn,18.654165404465175,73.7606943928577,15:02:23,Vehicle passing,0.058784,-24.61,-9.72,5.0,16000,False,audio_split/OSM_part5.wav
+OSM_part6,engine_idling,18.654193846572856,73.76069048643902,15:02:23,Vehicle passing,0.09172,-20.75,-7.81,5.0,16000,False,audio_split/OSM_part6.wav
+Parnakuti_part1,car_horn,18.653674586905954,73.75936501587002,15:06:57,Vehicle passing,0.109378,-19.22,-5.76,5.0,16000,False,audio_split/Parnakuti_part1.wav
+Parnakuti_part2,engine_idling,18.653749310342587,73.75932954566166,15:06:57,Vehicle passing,0.086906,-21.22,-7.77,5.0,16000,False,audio_split/Parnakuti_part2.wav
+Parnakuti_part3,engine_idling,18.653725329812683,73.75942083185626,15:06:57,Vehicle passing,0.066621,-23.53,-7.21,5.0,16000,False,audio_split/Parnakuti_part3.wav
+Parnakuti_part4,engine_idling,18.653696089802484,73.75937081841484,15:06:57,Vehicle passing,0.054533,-25.27,-9.28,5.0,16000,False,audio_split/Parnakuti_part4.wav
+Parnakuti_part5,car_horn,18.653669355835028,73.7594246654819,15:06:57,Vehicle passing,0.040883,-27.77,-10.65,5.0,16000,False,audio_split/Parnakuti_part5.wav
+Parnakuti_part6,engine_idling,18.653694098232172,73.7594243619977,15:06:57,Vehicle passing,0.058081,-24.72,-9.22,5.0,16000,False,audio_split/Parnakuti_part6.wav
+Poly_part1,background,18.653184518332203,73.76244030094554,15:18:19,Quiet with distant speech,0.001771,-55.03,-33.15,5.0,16000,True,audio_split/Poly_part1.wav
+Poly_part2,background,18.653224960617834,73.76238444488921,15:18:19,Quiet with distant speech,0.001599,-55.93,-42.7,5.0,16000,True,audio_split/Poly_part2.wav
+Suyog_part1,background,18.652483755747138,73.76089850977286,14:08:37,Quiet with distant speech,0.001578,-56.04,-40.91,5.0,16000,True,audio_split/Suyog_part1.wav
+Suyog_part2,background,18.65250872127426,73.76094511366715,14:08:37,Quiet with distant speech,0.001498,-56.49,-43.58,5.0,16000,True,audio_split/Suyog_part2.wav
+Suyog_part3,background,18.65246722149252,73.76089169220052,14:08:37,Quiet with distant speech,0.001349,-57.4,-40.32,5.0,16000,True,audio_split/Suyog_part3.wav
+RailwaySt_part1,background,18.648878959424593,73.76485794927467,13:00:11,Quiet with distant speech,0.014254,-36.92,-22.37,5.0,16000,False,audio_split/RailwaySt_part1.wav
+RailwaySt_part2,car_horn,18.648938324478724,73.76489668012626,14:00:11,Horn,0.018433,-34.69,-13.74,5.0,16000,False,audio_split/RailwaySt_part2.wav
+RailwaySt_part3,background,18.648943078504864,73.76493461547742,15:00:11,Quiet with distant speech,0.014815,-36.59,-23.39,5.0,16000,False,audio_split/RailwaySt_part3.wav
+RailwaySt_part4,background,18.64892312771976,73.76491060297967,15:00:11,Quiet with distant speech,0.013382,-37.47,-20.46,5.0,16000,False,audio_split/RailwaySt_part4.wav
+RailwaySt_part5,chatter,18.648944096717997,73.76489800611701,17:00:11,People talking,0.015113,-36.41,-21.59,5.0,16000,False,audio_split/RailwaySt_part5.wav
+RailwaySt_part6,background,18.648916379559637,73.76485071764938,18:00:11,Quiet with distant speech,0.016634,-35.58,-20.41,5.0,16000,False,audio_split/RailwaySt_part6.wav
+Reading Hall_part1,chatter,18.653062273282938,73.76287650072267,13:57:39,People talking,0.10262,-19.78,-6.95,5.0,16000,False,audio_split/Reading Hall_part1.wav
+Reading Hall_part2,chatter,18.653052754101836,73.76291400538501,13:57:39,People talking,0.122296,-18.25,-5.74,5.0,16000,False,audio_split/Reading Hall_part2.wav
+Reading Hall_part3,engine_idling,18.653012541912673,73.76282900840152,13:57:39,Vehicle passing,0.119726,-18.44,-6.83,5.0,16000,False,audio_split/Reading Hall_part3.wav
+Reading Hall_part4,chatter,18.653020789142698,73.76286683296524,13:57:39,People talking,0.08892,-21.02,-7.56,5.0,16000,False,audio_split/Reading Hall_part4.wav
+Reading Hall_part5,chatter,18.653013142918567,73.7629027373072,13:57:39,People talking,0.084442,-21.47,-8.14,5.0,16000,False,audio_split/Reading Hall_part5.wav
+Reading Hall_part6,chatter,18.653073641041125,73.76288907686178,13:57:39,People talking,0.045608,-26.82,-11.68,5.0,16000,False,audio_split/Reading Hall_part6.wav
+Reading Hall_part7,chatter,18.65304143559811,73.76288470157411,13:57:39,People talking,0.053841,-25.38,-11.64,2.09,16000,False,audio_split/Reading Hall_part7.wav
+SportsComplex_part1,background,18.65339685706912,73.76273924840841,15:25:53,Quiet with distant speech,0.001497,-56.5,-38.99,5.0,16000,True,audio_split/SportsComplex_part1.wav
+SportsComplex_part2,car_horn,18.653436756647395,73.76270494911513,15:25:53,Horn,0.002625,-51.62,-33.2,5.0,16000,True,audio_split/SportsComplex_part2.wav
+SportsComplex_part3,engine_idling,18.653370929222916,73.76269835918443,15:25:53,Vehicle passing,0.002718,-51.31,-31.99,5.0,16000,True,audio_split/SportsComplex_part3.wav
+SportsComplex_part4,car_horn,18.653387038292305,73.76274993611555,15:25:53,Horn,0.001323,-57.57,-35.71,5.0,16000,True,audio_split/SportsComplex_part4.wav
+SportsComplex_part5,car_horn,18.653421555113855,73.76275001133948,15:25:53,Horn,0.002454,-52.2,-28.75,5.0,16000,True,audio_split/SportsComplex_part5.wav
+SportsComplex_part6,background,18.65336887981655,73.76275570723186,15:25:53,Quiet with distant speech,0.001252,-58.05,-43.27,5.0,16000,True,audio_split/SportsComplex_part6.wav
+SportsComplex_part7,background,18.653353697990983,73.76276032405526,15:25:53,Quiet with distant speech,0.001471,-56.65,-42.63,5.0,16000,True,audio_split/SportsComplex_part7.wav
+Background 1,background,18.653948975145294,73.76217313423989,13:00:11,Quiet with distant speech,0.018292,-34.75,-19.67,4.0,44100,False,audio_split/Background 1.wav
+Background 2,background,18.654820122128726,73.76376015162947,16:00:11,Quiet with distant speech,0.017796,-34.99,-20.86,4.0,44100,False,audio_split/Background 2.wav
+Background 3,background,18.654896969765236,73.7637898295179,15:18:19,Quiet with distant speech,0.035902,-28.9,-14.56,4.0,48000,False,audio_split/Background 3.wav
+Engine1,engine_idling,18.653830812037956,73.76450099639308,13:57:39,Vehicle,0.108987,-19.25,-10.27,4.0,44100,False,audio_split/Engine1.wav
+Engine2,engine_idling,18.653813340375653,73.76450619668773,13:57:39,Vehicle,0.102127,-19.82,-12.19,4.0,44100,False,audio_split/Engine2.wav
+Engine3,engine_idling,18.65383714605902,73.76451557926696,13:38:23,Vehicle,0.099908,-20.01,-12.4,4.0,44100,False,audio_split/Engine3.wav
+Engine4,engine_idling,18.65293136720769,73.7600780005342,13:38:23,Vehicle,0.099207,-20.07,-12.4,4.0,44100,False,audio_split/Engine4.wav
+Engine5,engine_idling,18.652869657005887,73.7600227995157,13:38:23,Vehicle,0.121935,-18.28,-3.88,4.0,44100,False,audio_split/Engine5.wav
+Engine6,engine_idling,18.65270825589985,73.76409655829526,13:43:34,Vehicle,0.06332,-23.97,-14.83,3.24,96000,False,audio_split/Engine6.wav
+Engine7,engine_idling,18.652672934224192,73.76406839819398,13:00:11,Vehicle,0.06201,-24.15,-14.77,4.0,96000,False,audio_split/Engine7.wav
+Engine8,engine_idling,18.652699744015514,73.76411682801411,13:48:40,Vehicle,0.056626,-24.94,-15.56,4.0,96000,False,audio_split/Engine8.wav
+Engine9,engine_idling,18.64986660912999,73.76213059422737,13:00:11,Vehicle,0.053822,-25.38,-16.27,4.0,96000,False,audio_split/Engine9.wav
+Engine10,engine_idling,18.649808800347497,73.76217355980181,13:57:39,Vehicle,0.054576,-25.26,-16.16,4.0,96000,False,audio_split/Engine10.wav
+Engine11,engine_idling,18.654298005192455,73.76122526446348,13:43:34,Vehicle,0.088341,-21.08,-9.69,4.0,48000,False,audio_split/Engine11.wav
+Engine12,engine_idling,18.654309793516255,73.76119965412522,17:00:11,Vehicle,0.091667,-20.76,-9.11,4.0,48000,False,audio_split/Engine12.wav
+Engine13,engine_idling,18.654329710778864,73.76123008332607,13:48:40,Vehicle,0.10553,-19.53,-9.11,4.0,48000,False,audio_split/Engine13.wav
+H1,car_horn,18.653831801476592,73.764439050025,15:06:57,Horn,0.068832,-23.24,-7.24,4.0,44100,False,audio_split/H1.wav
+H2,car_horn,18.653836073058326,73.76443973481888,13:38:23,Horn,0.095591,-20.39,-5.91,4.0,44100,False,audio_split/H2.wav
+H3,car_horn,18.65285169521305,73.76007126005607,13:38:23,Horn,0.101229,-19.89,-5.91,4.0,44100,False,audio_split/H3.wav
+H4,car_horn,18.652902074730257,73.76002501906414,13:38:23,Horn,0.038942,-28.19,-10.28,4.0,44100,False,audio_split/H4.wav
+H5,car_horn,18.652892741100313,73.76000170605127,13:38:23,Horn,0.050807,-25.88,-10.28,4.0,44100,False,audio_split/H5.wav
+H6,car_horn,18.652873210781046,73.76004122432602,15:06:57,Horn,0.064776,-23.77,-10.05,4.0,44100,False,audio_split/H6.wav
+H7,car_horn,18.654815986536732,73.76378699935532,15:06:57,Horn,0.085754,-21.33,-4.71,4.0,44100,False,audio_split/H7.wav
+H8,car_horn,18.65483776151714,73.76373158210275,13:00:11,Horn,0.097545,-20.22,-3.87,4.0,44100,False,audio_split/H8.wav
+H9,car_horn,18.65271329097039,73.76412128904758,14:00:11,Horn,0.090559,-20.86,-3.87,4.0,44100,False,audio_split/H9.wav
+H10,car_horn,18.652651320293202,73.7640675347465,14:00:11,Horn,0.06923,-23.19,-9.58,4.0,44100,False,audio_split/H10.wav
+H11,car_horn,18.649828879062174,73.76213216817212,13:00:11,Horn,0.075302,-22.46,-6.69,4.0,44100,False,audio_split/H11.wav
+H12,car_horn,18.64984730189589,73.76218013546315,17:00:11,Horn,0.099353,-20.06,-5.68,4.0,44100,False,audio_split/H12.wav
+H13,car_horn,18.649813362960238,73.76218106351216,17:00:11,Horn,0.03254,-29.75,-14.07,4.0,16000,False,audio_split/H13.wav
+H14,car_horn,18.654384178208275,73.76123474299015,13:00:11,Horn,0.020799,-33.64,-21.51,1.14,16000,False,audio_split/H14.wav
+H15,car_horn,18.654383244729495,73.76124360913337,15:02:23,Horn,0.035539,-28.99,-14.41,4.0,16000,False,audio_split/H15.wav
+H16,car_horn,18.654312178229585,73.76126858520796,13:57:39,Horn,0.031906,-29.92,-10.6,4.0,16000,False,audio_split/H16.wav
+H17,car_horn,18.65433672485059,73.76122263003484,13:57:39,Horn,0.119056,-18.48,-9.0,0.225,48000,False,audio_split/H17.wav
+H18,car_horn,18.65148108783098,73.76360629564729,13:48:40,Horn,0.138589,-17.17,-6.15,0.255,16000,False,audio_split/H18.wav
+H19,car_horn,18.65147948404944,73.76365351861946,13:48:40,Horn,0.153324,-16.29,-5.23,0.19,16000,False,audio_split/H19.wav
+H20,car_horn,18.651454688694734,73.76360108322513,13:48:40,Horn,0.215235,-13.34,-1.94,4.0,44100,False,audio_split/H20.wav
+M1,street_music,18.6507589564334,73.76287789714208,15:02:23,Music,0.0743,-22.58,-9.12,4.0,44100,False,audio_split/M1.wav
+M2,street_music,18.650748267902323,73.76284184563814,15:02:23,Music,0.075343,-22.46,-9.12,4.0,44100,False,audio_split/M2.wav
+M3,street_music,18.650703147875124,73.76283653507434,15:02:23,Music,0.074762,-22.53,-9.83,4.0,44100,False,audio_split/M3.wav
+M4,street_music,18.652864864646425,73.76133326484147,15:18:19,Music,0.075681,-22.42,-6.76,4.0,24000,False,audio_split/M4.wav
+M5,street_music,18.652927826588595,73.76132059801205,15:18:19,Music,0.046383,-26.67,-8.34,4.0,24000,False,audio_split/M5.wav
+M6,street_music,18.652860956189066,73.7613065974206,13:00:11,Music,0.043291,-27.27,-8.51,4.0,24000,False,audio_split/M6.wav
+M7,street_music,18.652851489487208,73.76127789529444,13:57:39,Music,0.025108,-32.0,-16.65,4.0,24000,False,audio_split/M7.wav
+M8,street_music,18.653584945276027,73.76062232943201,13:57:39,Music,0.142819,-16.9,-3.52,4.0,44100,False,audio_split/M8.wav
+M9,street_music,18.655117565045412,73.76328464370427,13:43:34,Music,0.09147,-20.77,-5.75,4.0,44100,False,audio_split/M9.wav
+M10,street_music,18.655043205527154,73.7632940242898,13:57:39,Music,0.11448,-18.83,-1.72,4.0,44100,False,audio_split/M10.wav
+M11,street_music,18.655086213554743,73.76332392266647,14:51:46,Music,0.116416,-18.68,-4.52,4.0,44100,False,audio_split/M11.wav
+M12,street_music,18.655095161961533,73.76334045959227,13:00:11,Music,0.106153,-19.48,-5.81,4.0,44100,False,audio_split/M12.wav
+M13,street_music,18.653598763754403,73.76311001973767,14:51:46,Music,0.116049,-18.71,-4.18,4.0,44100,False,audio_split/M13.wav
+M14,street_music,18.653647821634863,73.76307199338969,14:51:46,Music,0.100376,-19.97,-5.16,4.0,44100,False,audio_split/M14.wav
+M15,street_music,18.653611778313273,73.76313948652806,14:51:46,Music,0.014689,-36.66,-22.59,4.0,48000,False,audio_split/M15.wav
+M16,street_music,18.653496230583062,73.76107978969166,13:48:40,Music,0.016737,-35.53,-23.28,4.0,48000,False,audio_split/M16.wav
+M17,street_music,18.65349635297108,73.76106143540525,13:48:40,Music,0.042629,-27.41,-12.9,4.0,48000,False,audio_split/M17.wav
+M18,street_music,18.65348657746841,73.76106717207462,13:48:40,Music,0.03568,-28.95,-12.88,4.0,48000,False,audio_split/M18.wav
